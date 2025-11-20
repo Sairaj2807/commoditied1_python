@@ -1,0 +1,7 @@
+requests
+selenium
+webdriver-manager
+beautifulsoup4
+lxml
+apscheduler
+pytz

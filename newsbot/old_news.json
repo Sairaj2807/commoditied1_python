@@ -1,0 +1,37 @@
+{
+    "scraped_on_date": "19-11-2025",
+    "scraped_on_time": "10:46:18",
+    "total_news": 5,
+    "news": [
+        {
+            "title": "US Crude Oil Inventories Continue to Rise as Production Hits New High",
+            "source_text": "OilPrice",
+            "source_url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Continue-to-Rise-as-Production-Hits-New-High.html",
+            "excerpt": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States saw a large build of 4.4 million barrels in the week ending November 14. Crude oil…"
+        },
+        {
+            "title": "Exxon Joins Chevron in Eyeing Lukoil’s Global Fire Sale",
+            "source_text": "OilPrice",
+            "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Exxon-Joins-Chevron-in-Eyeing-Lukoils-Global-Fire-Sale.html",
+            "excerpt": "Exxon is now circling the same distressed prize Chevron has been eyeing: chunks of Lukoil’s global portfolio, suddenly up for grabs after Washington loosened the legal chokehold on the sanctioned…"
+        },
+        {
+            "title": "Syria’s Gas Gambit Brings ConocoPhillips Back Into Play",
+            "source_text": "OilPrice",
+            "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Syrias-Gas-Gambit-Brings-ConocoPhillips-Back-Into-Play.html",
+            "excerpt": "Syria has just put a big Western flag in its gas patch. The state-owned Syrian Petroleum Company has signed a memorandum of understanding with ConocoPhillips and U.S.-based Novaterra to develop…"
+        },
+        {
+            "title": "Ukraine Diversifies U.S. LNG Import Routes with Lithuania Shipments",
+            "source_text": "OilPrice",
+            "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Ukraine-Diversifies-US-LNG-Import-Routes-with-Lithuania-Shipments.html",
+            "excerpt": "Ukraine’s largest private energy company, DTEK, said on Tuesday it imported the first U.S. LNG cargo via the northern route from Lithuania as…"
+        },
+        {
+            "title": "Goldman Sachs: Oil Prices To Drop to $53 In 2026",
+            "source_text": "OilPrice",
+            "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Oil-Prices-To-Drop-to-53-In-2026.html",
+            "excerpt": "Oil prices are set to further drop into next year from current levels amid a large surplus on the market, with the U.S. benchmark WTI Crude expected to…"
+        }
+    ]
+}
